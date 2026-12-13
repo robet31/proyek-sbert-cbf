@@ -1,1 +1,1 @@
-fix: resolve race condition on async - 2026-12-12
+fix: resolve conflict between dependencies - 2026-12-13
